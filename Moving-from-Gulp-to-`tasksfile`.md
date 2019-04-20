@@ -72,7 +72,7 @@ Provide your own `buildSVG` function as it suits your needs.
 
 ## Code organization and re-use
 
-In Gulp 4, if you want to define and share a set of non-trival tasks, you are encouraged to a [custom registry with Undertaker](https://github.com/gulpjs/undertaker-registry). With `tasksfile`, there's nothing new to learn or do. `tasksfile` files are just modules that export functions. You can export and import methods as you would with normal JavaScript code, without learning an additional approach to share code. 
+In Gulp 4, if you want to define and share a set of non-trival tasks, you are encouraged to a [custom registry with Undertaker](https://github.com/gulpjs/undertaker-registry). With `tasksfile`, there's nothing new to learn or do. `tasksfile` files are just node modules. You can export and import methods as you would with normal JavaScript code, without learning an additional approach to share code. 
 
 ## tasksfile replacements for Gulp plugins
 
